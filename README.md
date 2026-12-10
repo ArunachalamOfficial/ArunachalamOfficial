@@ -142,17 +142,32 @@ I am a **Junior Data Analyst at HBSPL** passionate about transforming messy oper
 
 ---
 
-### 📊 GitHub Analytics
+### 🎯 Domain Expertise & Analytics Workflow
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <h4>📥 1. Extract & Clean</h4>
+      <sub>MySQL (Joins, CTEs, Subqueries)<br/>Python (Pandas, NumPy)<br/>Power Query & ETL Pipelines</sub>
+    </td>
+    <td align="center" width="33%">
+      <h4>🧩 2. Model & Validate</h4>
+      <sub>Star Schema Data Modeling<br/>SQL ↔ Excel Reconciliation<br/>99%+ Reporting Accuracy</sub>
+    </td>
+    <td align="center" width="33%">
+      <h4>📊 3. Visualize & Automate</h4>
+      <sub>Power BI & Custom DAX<br/>Executive KPI Dashboards<br/>Drill-Through Regional Views</sub>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ArunachalamOfficial&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArunachalamOfficial&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img src="https://img.shields.io/badge/Sales%20Analytics-0F172A?style=for-the-badge&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Inventory%20%26%20Supply%20Chain-0F172A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/KPI%20Reporting-0F172A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Data%20Reconciliation-0F172A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Executive%20Dashboards-0F172A?style=for-the-badge" />
 </p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ArunachalamOfficial&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</p>
-
 ---
 
 <!-- Animated Wave Footer -->
